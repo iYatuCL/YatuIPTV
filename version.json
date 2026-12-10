@@ -1,8 +1,8 @@
 {
-    "versionCode":  50,
-    "versionName":  "1.14.9",
-    "url":  "https://github.com/iYatuCL/YatuIPTV/releases/download/v1.14.9/YatuIPTV-1.14.9.apk",
-    "sha256":  "57f9b3262132ea733da9b3c5a40684904b92c343d83f7aed9607edeed6a479e0",
-    "notas":  "Misma base que 1.14.8 (fallback de lista y proteccion anti-placeholder).",
-    "obligatoria":  false
+    "versionCode":  51,
+    "versionName":  "1.14.10",
+    "url":  "https://github.com/iYatuCL/YatuIPTV/releases/download/v1.14.10/YatuIPTV-1.14.10.apk",
+    "sha256":  "afbb95a316e0acc042eb80914b69637231a7fe903d8459e51a8b08e1f896fe29",
+    "notas":  "Blindaje de seguridad (release ofuscado, revocacion total desde Gist) y correccion de cierres en canales HLS con comerciales.",
+    "obligatoria":  true
 }
