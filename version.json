@@ -1,8 +1,8 @@
 {
-    "versionCode":  51,
-    "versionName":  "1.14.10",
-    "url":  "https://github.com/iYatuCL/YatuIPTV/releases/download/v1.14.10/YatuIPTV-1.14.10.apk",
-    "sha256":  "afbb95a316e0acc042eb80914b69637231a7fe903d8459e51a8b08e1f896fe29",
-    "notas":  "Blindaje de seguridad (release ofuscado, revocacion total desde Gist) y correccion de cierres en canales HLS con comerciales.",
-    "obligatoria":  true
+    "versionCode":  52,
+    "versionName":  "1.14.11",
+    "url":  "https://github.com/iYatuCL/YatuIPTV/releases/download/v1.14.11/YatuIPTV-1.14.11.apk",
+    "sha256":  "14c1c503874fd7be34a1b47a0534a4833e298e47bd25339a265db118414981de",
+    "notas":  "Guia EPG ligera (Ahora y proxima hora), logos claros de canales, encabezado limpio en el reproductor y boton OK siempre muestra info sin pausar.",
+    "obligatoria":  false
 }
