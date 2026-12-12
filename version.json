@@ -1,8 +1,8 @@
 {
-    "versionCode":  52,
-    "versionName":  "1.14.11",
-    "url":  "https://github.com/iYatuCL/YatuIPTV/releases/download/v1.14.11/YatuIPTV-1.14.11.apk",
-    "sha256":  "14c1c503874fd7be34a1b47a0534a4833e298e47bd25339a265db118414981de",
-    "notas":  "Guia EPG ligera (Ahora y proxima hora), logos claros de canales, encabezado limpio en el reproductor y boton OK siempre muestra info sin pausar.",
+    "versionCode":  53,
+    "versionName":  "1.14.12",
+    "url":  "https://github.com/iYatuCL/YatuIPTV/releases/download/v1.14.12/YatuIPTV-1.14.12.apk",
+    "sha256":  "449bb5b2b86d95c6b69c8fc7f74d43708ab186fc627159e4c17a58ab942314e3",
+    "notas":  "Agrega reporte de presencia en tiempo real a YatuPanel por HTTPS (Tailscale Funnel) para ver equipos y canales activos desde cualquier red.",
     "obligatoria":  false
 }
